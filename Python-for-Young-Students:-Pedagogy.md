@@ -43,3 +43,7 @@ This one's a no brainer.  Requires an understanding of the importance of non-cha
 
 ## Next Steps
 python learning pedagogy diverges here.  Some say visual learning is key.  But students who have had block coding experience already have had that visual experience.  Building something fast and easy that can handle growing complexity as their understanding deepens...that's where using the bwx-adventure module comes into play.  It is simple to learn and there are immediate results.  Note that the bwx-adventure module is a layer of code over basic python.  There is the chance that learning to use the game module will teach students to use the game module--but not actually learn python.  There is a difference.  Will need to address that.
+
+Include thoughts on why we're using bwx-adventure instead of writing from scratch.
+
+Include link to the trinket.io blog where I first read about the python text adventure game module. 

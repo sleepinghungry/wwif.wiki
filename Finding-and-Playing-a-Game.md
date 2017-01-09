@@ -11,7 +11,7 @@ You can download a game by doing the following:
 2. Click on the "Sign In" link.  
 3. Sign in with your child's account credentials.
 4. Find the ["sleepinghungry/wwif" link](https://github.com/sleepinghungry/wwif/) on the right hand side of the home page, under the "Repositories you contribute to" section.  You may need to scroll down a little bit to see it.
-5. Click on the ["dist" link](https://github.com/sleepinghungry/wwif/tree/master/dist).  
+5. Click on the ["dist"](https://github.com/sleepinghungry/wwif/tree/master/dist) folder link.  
 6. Click on the game that you want to download.  
 (Games ending in .exe will be playable on Windows 64-bit computers.)  
 (Games without an ending will be playable on Mac computers.)  

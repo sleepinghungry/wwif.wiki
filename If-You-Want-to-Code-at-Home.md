@@ -16,7 +16,7 @@ For Windows users, you'll want to double check whether you're running a 32-bit o
 
 https://www.pcworld.com/article/3096790/windows/why-it-matters-whether-your-windows-is-32-bit-or-64-bit.html
 
-For 64-bit Windows, download the Windows x86-64 executable installer.
+For 64-bit Windows, download the Windows x86-64 executable installer.  
 For 32-bit Windows, download the Windows x86 executable installer.
 
 Once downloaded, double click on the downloaded file to run the installer.
@@ -27,7 +27,10 @@ Students should already be familiar with how to use the required tools.  These i
 #### Quick Overview
 The workflow that students have been taught follows:  
 
-1. Use Github Desktop to clone wwif.  *(Once cloned, wwif will not need to be cloned again.  Instead the first step should be to Sync changes in case some another student has synced changes.)*  
+1. Use Github Desktop to clone wwif.  
+
+*(Once cloned, wwif will not need to be cloned again.  Instead the first step should be to Sync changes in case some another student has synced changes.)*  
+
 2. Open IDLE.  
 3. Open a game file (or create a new one).  
 4. Write some code or make some changes.  

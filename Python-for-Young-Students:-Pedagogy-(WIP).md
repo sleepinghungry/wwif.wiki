@@ -1,4 +1,4 @@
-# Python for Young Students - Pedagogy
+# Python for Young Students - Pedagogy (WIP)
 There are a million things to learn when learning python.  And most of those things, like, say type safety, will have to be actively not taught to the average young student of python.  Even before learning python, the average young student at Willow Wind will have to learn how to use the computer to learn python.  Below is a rough map outlining the journey the students will need to take.
 
 ## Prerequisites

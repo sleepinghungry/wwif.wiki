@@ -27,19 +27,24 @@ Students should already be familiar with how to use the required tools.  These i
 #### Quick Overview
 The workflow that students have been taught follows:  
 
-1. Use Github Desktop to clone wwif.  
+##### GitHub Desktop
+1. Open GitHub Desktop.  
+2. Use Github Desktop to clone wwif.  
 
-   *(Once cloned, wwif will not need to be cloned again.  Instead the first step should be to Sync changes in case some another student has synced changes.)*  
+   Once cloned, wwif will not need to be cloned again.  Instead the 2nd step should be to Sync changes to get the most up-to-date code.
 
-2. Open IDLE.  
-3. Open a game file (or create a new one).  
-4. Write some code or make some changes.  
-5. Save.  
-6. Test the code or the changes by running the module.  
-7. Fix any errors and retest.  
-8. If everything looks good, go back to Github Desktop.  
-9. Commit the changes.  
-10. Sync changes.  
-11. Fix conflicts, if necessary.  
-12. Commit fixes.  
-13. Sync fixes.  
+##### IDLE
+3. Open IDLE.  
+4. Open a game file (or create a new one).  
+5. Write some code or make some changes.  
+6. Save.  
+7. Test the code or the changes by running the module.  
+8. Fix any errors and retest.  
+9. If everything looks good, go back to Github Desktop.  
+
+##### GitHub Desktop
+10. Commit the changes.  
+11. Sync changes.  
+12. Fix conflicts, if necessary.  
+13. Commit fixes.  
+14. Sync fixes.  

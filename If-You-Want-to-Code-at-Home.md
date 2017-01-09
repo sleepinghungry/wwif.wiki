@@ -29,7 +29,7 @@ The workflow that students have been taught follows:
 
 1. Use Github Desktop to clone wwif.  
 
-*(Once cloned, wwif will not need to be cloned again.  Instead the first step should be to Sync changes in case some another student has synced changes.)*  
+   *(Once cloned, wwif will not need to be cloned again.  Instead the first step should be to Sync changes in case some another student has synced changes.)*  
 
 2. Open IDLE.  
 3. Open a game file (or create a new one).  

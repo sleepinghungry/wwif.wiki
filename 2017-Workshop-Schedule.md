@@ -40,30 +40,38 @@ Free Agents:
 Everybody: Lesson on Items
 
 #### 1:30 - 2:30
-Free Agents: continue to map out Zork.
-
 Game Designers: Make a list of items, descriptions, where they appear, and special actions (verbs).
+
+Free Agents: Item practice.  Code Game Designer's items.
+
+
 
 
 ## Day Six
-### Actors (Other People, Animals, Robots, Pets)
+### Actors (Non-Player Characters, Animals, Robots, Pets)
 #### 12:30 - 1:30
 Everybody: Lesson on Actors
 
 #### 1:30 - 2:30
+Game Designers: Make a list of actors, descriptions, where they appear, and special actions (verbs).
+
+Free Agents: Actor practice.  Code Game Designer's actors.
+
 
 
 ## Day Seven
-#### 12:30 - 1:30
-Everybody: Lesson on (in-game) Dying
+Game Designers: Mad rush to finish game.
 
-#### 1:30 - 2:30
-Free Agents: continue to map out Zork.
+Free Programmer: Help game designers finish games.  Map Zork.
 
-Game Designers: Make a list of items, descriptions, where they appear, and special actions (verbs).
+
+
 ## Day Eight
-### 12:30 - 2:30
-Game Designers: mad rush to finish game.
+Game Designers: Mad rush to finish game.
+
+Free Programmer: Help game designers finish games.  Map Zork.
+
+
 
 ## Day Nine
 Game Designers: Watch people as they play your game.  Complete an assessment form for their reactions afterwards.  Make a list of potential changes if possible.

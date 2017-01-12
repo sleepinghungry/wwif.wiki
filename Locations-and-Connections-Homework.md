@@ -53,4 +53,4 @@ Square brackets are used for directions when you want to be able to type two dif
 
 #### Returns 1 Player object
 1. Use a new variable name:  
-   **name_of_player_variable =** game.new_player(location)
+   **name_of_player_variable =** game.new_player(name_of_a_location_variable)

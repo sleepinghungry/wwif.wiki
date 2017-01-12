@@ -44,12 +44,13 @@
 
 #### But, what about those square brackets?  []
 Square brackets are used for directions when you want to be able to type two different directions to go to the same place.  So, you could type IN to go into a building.  Or EAST to go into the same building.  To make a connection take two directions for one place:  
-   game.new_connection("Name of the Connection", name_of_a_location_variable, name_of_a_location_variable, **[DIRECTION1, DIRECTION2]**, **[REVERSE_DIRECTION1, REVERSE_DIRECTION2]**)
+   game.new_connection("Name of the Connection", name_of_a_location_variable, name_of_a_location_variable, **[DIRECTION1, DIRECTION2]**, [REVERSE_DIRECTION])
                                             
 ###  New Player command: **game.new_player()**
 #### Requires 1 piece of info
-1. Location where the player should start:
+1. Location where the player should start:  
    game.new_player(**name_of_a_location_variable**)
+
 #### Returns 1 Player object
-1. Use a new variable name:
+1. Use a new variable name:  
    **name_of_player_variable =** game.new_player(location)

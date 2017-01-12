@@ -37,10 +37,10 @@
    game.new_connection("Name of the Connection", name_of_a_location_variable, **name_of_a_location_variable**)  
 
 4. The _direction_ for going from the start location to the end location (like IN or NORTH)  
-   game.new_connection("Name of the Connection", name_of_a_location_variable, name_of_a_location_variable, **SOME_DIRECTION**)
+   game.new_connection("Name of the Connection", name_of_a_location_variable, name_of_a_location_variable, **DIRECTION**)
 
 5. The _reverse direction_ for going from the end location back to the start  (like OUT or SOUTH)
-   game.new_connection("Name of the Connection", name_of_a_location_variable, name_of_a_location_variable, DIRECTION, **DIRECTION**)
+   game.new_connection("Name of the Connection", name_of_a_location_variable, name_of_a_location_variable, DIRECTION, **REVERSE_DIRECTION**)
 
 #### But, what about those square brackets?  []
 Square brackets are used for directions when you want to be able to type two different directions to go to the same place.  So, you could type IN to go into a building.  Or EAST to go into the same building.  To make a connection take two directions for one place:  

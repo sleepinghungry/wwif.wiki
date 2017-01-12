@@ -25,7 +25,7 @@
 ### Choose Which Games to Work On
 Will need to figure out with students, who, exactly really really wants to finish a game, because finishing a game means *no more Zork for the rest of the workshop*.  Those who do not really want to finish a game will become Free Agent programmers.  Those who really really want to finish a game (Game Designers) will be assigned Free Agents to help them.
 
-Game Designers: 
+Game Designers:  
 1. Write complete list of locations and their descriptions of their game world.  
 2. Then, draw a map with those locations and exactly how they are connected.  
    The list and map will then be given to a pair of Free Agents who will write the code for the locations and connections.

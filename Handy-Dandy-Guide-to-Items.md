@@ -69,7 +69,7 @@
 
 2. Add the make_requirement command:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;location_or_connection_variable **. make_requirement()**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Example: office_door.make_requirement*
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Example: office_door.make_requirement()*
 
 3. Add the item that is required for your location or connection  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;location_or_connection_variable. make_requirement(**item_variable**)  

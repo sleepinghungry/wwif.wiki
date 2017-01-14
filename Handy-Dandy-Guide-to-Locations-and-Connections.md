@@ -32,35 +32,40 @@
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;***game***
 
-1. Add the new_connection command:  
+2. Add the new_connection command:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game_variable**.new_connection()**  
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game*___.new_connection()___
 
-2. Add the name of the connection:  
+3. Add the name of the connection:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game_variable.new_connection(**"Name of the Connection"**)  
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_connection(*___"Front Door"___*)*
 
-3. Add the location variable where the connection starts (the "from")  
+4. Add the location variable where the connection starts (the "from")  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game_variable.new_connection("Name of the Connection"**, from_location_variable**)  
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_connection("Front Door"*___, sidewalk___*)*
 
-4. Add the location variable where the connection end (the "to")  
+5. Add the location variable where the connection end (the "to")  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game_variable.new_connection("Name of the Connection", from_location_variable**, to_location_variable**)  
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_connection("Front Door", sidewalk*___, vestibule___*)*
 
-5. Add the direction for going from the start location to the end location (like IN or NORTH):  
+6. Add the direction for going from the start location to the end location (like IN or NORTH):  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game.new_connection("Name of the Connection", name_of_a_location_variable, name_of_a_location_variable**, DIRECTION**)  
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_connection("Front Door", sidewalk, vestibule*___, IN___*)*
 
-6. Add the reverse direction (the direction for going from the end location to the start location:  
+7. Add the reverse direction (the direction for going from the end location to the start location:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game.new_connection("Name of the Connection", from_location_variable, to_location_variable, DIRECTION**, REVERSE_DIRECTION**)  
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_connection("Front Door", sidewalk, vestibule, IN*___, OUT___*)*
+
+8. Store the new connection in a variable:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**connection_variable =** game.new_connection("Name of the Connection", from_location_variable, to_location_variable, DIRECTION, REVERSE_DIRECTION)  
+*Example:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;***front_door =*** *game.new_connection("Front Door", sidewalk, vestibule, IN, OUT)*
 
 One other thing. Those square brackets [] around the directions:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Square brackets are used for directions when you want to be able to type two different directions to go to the same place.  So, you  

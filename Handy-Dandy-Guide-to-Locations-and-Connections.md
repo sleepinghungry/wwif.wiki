@@ -73,8 +73,7 @@ Square brackets are used for directions when you want to be able to type two dif
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*front_door  = game.new_connection("Front Door", sidewalk, vestibule,* ___[IN, EAST]___*,* ___[OUT, WEST]___*)*
 
-##### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Note that where just IN used to be as the fourth piece of info needed by new_connection(), there is now [IN, EAST] as that fourth piece of  
-##### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;information.
+*Note that where just IN used to be as the fourth piece of info needed by new_connection(), there is now [IN, EAST] as that fourth piece of information.*
                                             
 
 ### To set where the game starts:

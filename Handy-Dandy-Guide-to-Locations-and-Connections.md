@@ -78,7 +78,7 @@ Square brackets are used for directions when you want to be able to type two dif
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;***game***
 
 2. Use the new_player command:  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game **. new_player()**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game**.new_player()**  
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game*___.new_player()___
 

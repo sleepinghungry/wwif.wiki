@@ -58,7 +58,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_connection("Front Door", sidewalk, vestibule*___, IN___*)*
 
 6. Add the reverse direction (the direction for going from the end location to the start location:  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game.new_connection("Name of the Connection", from_location_variable, to_location_variable, DIRECTION**, REVERSE_DIRECTION)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game.new_connection("Name of the Connection", from_location_variable, to_location_variable, DIRECTION**, REVERSE_DIRECTION**)  
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_connection("Front Door", sidewalk, vestibule, IN*___, OUT___*)*
 

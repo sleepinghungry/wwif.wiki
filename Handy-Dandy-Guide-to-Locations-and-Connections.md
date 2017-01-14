@@ -66,7 +66,7 @@ One other thing. Those square brackets [] around the directions:
 Square brackets are used for directions when you want to be able to type two different directions to go to the same place.  So, you could type IN to go into a building.  Or EAST to go into the same building.  To make a connection have two directions go to a single location:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game.new_connection("Name of the Connection", from_location_variable, to_location_variable, **[DIRECTION1, DIRECTION2]**, **[REVERSE_DIRECTION1, REVERSE_DIRECTION2]**)  
 *Example:*  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_connection("Front Door", sidewalk, vestibule, *___[IN, EAST]___*,* ___[OUT, WEST]___*)*
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_connection("Front Door", sidewalk, vestibule,* ___[IN, EAST]___*,* ___[OUT, WEST]___*)*
 
 ##### Note that where just IN used to be as the fourth piece of info needed by new_connection(), there is now [IN, EAST] as that fourth piece of information.
                                             

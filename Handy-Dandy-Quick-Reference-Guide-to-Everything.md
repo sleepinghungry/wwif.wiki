@@ -1,4 +1,4 @@
-# Handy Dandy Quick Reference Guide to Everything
+# Handy Dandy Quick Reference Guide to Everything (So Far)
 ## Locations and Connections
 ### Command to create a new location:
 ######&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**location_variable = game_variable.new_location("Name of Location","Description of Location")**

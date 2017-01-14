@@ -42,7 +42,7 @@
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*stick.add_phrase(*___"wave stick"___*)*
 
-4. Add what the game says when the in-game command is used (THERE ARE TWO END PARENTHESIS!!!):  
+4. Add what the game says when the in-game command is used (THERE ARE TWO END PARENTHESES!!!):  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;item_variable.add_phrase("in-game command"**, Say("What the game will say.")**)  
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*stick.add_phrase("wave stick"*___, Say("You feel like a powerful wizard!")___*)*

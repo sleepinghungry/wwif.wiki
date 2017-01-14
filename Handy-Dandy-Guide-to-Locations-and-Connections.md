@@ -34,7 +34,7 @@
 
 1. Add the new_connection command:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game_variable**.new_connection()**  
-*Example:* 
+*Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game*___.new_connection()___
 
 2. Add the name of the connection:  

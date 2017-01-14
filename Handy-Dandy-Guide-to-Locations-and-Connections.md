@@ -24,7 +24,7 @@
 5. Store your new location in a variable:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**location_variable =** game.new_location("Name of Location","Description of the location")  
 *Example:*  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sidewalk = game.new_location("sidewalk", "You are outside on a sidewalk.  There is a large glass door to the east.")*
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*sidewalk = game.new_location("sidewalk", "You are outside on a sidewalk.  There is a large glass door to the east.")*
 
 ### To create a new location
 1. Type in the game variable:  

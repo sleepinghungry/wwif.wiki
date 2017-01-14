@@ -54,7 +54,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;***office_door***
 
 2. Add the make_requirement command:  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;location_or_connection_variable **. make_requirement()**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;location_or_connection_variable**.make_requirement()**  
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*office_door*___.make_requirement()___
 

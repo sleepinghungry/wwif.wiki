@@ -12,7 +12,7 @@
                                                                                                                                                                                                                                                                                                   
 > REMEMBER: CTRL-C to copy, CTRL-V to paste.
 
-###### Use the ([The Handy Dandy Guide to Locations and Connections](https://github.com/sleepinghungry/wwif/wiki/Handy-Dandy-Guide-to-Locations-and-Connections/) for step-by-step instructions
+###### Use the [The Handy Dandy Guide to Locations and Connections](https://github.com/sleepinghungry/wwif/wiki/Handy-Dandy-Guide-to-Locations-and-Connections/) for step-by-step instructions
 
 
 ## Items Homework
@@ -26,4 +26,4 @@
    * 1 add phrase commands, and (to bounce the ball)
    * 1 make requirement command (to make the key required to open a door)
 
-###### Use the ([The Handy Dandy Guide to Items](https://github.com/sleepinghungry/wwif/wiki/Handy-Dandy-Guide-to-Items/) for step-by-step instructions
+###### Use the [The Handy Dandy Guide to Items](https://github.com/sleepinghungry/wwif/wiki/Handy-Dandy-Guide-to-Items/) for step-by-step instructions

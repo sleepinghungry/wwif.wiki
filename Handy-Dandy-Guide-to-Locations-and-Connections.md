@@ -3,56 +3,70 @@
 ### To create a new location
 1. Type in the game variable:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**game_variable**  
-*Example: game*
+*Example:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game*
    
 2. Add the new_location command to it:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game_variable **. new_location()**  
-*Example: game.new_location()*
+*Example:* 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_location()*
 
 3. Add the name of the location in double quotes:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game_variable.new_location(**"Name of Location"**)  
-*Example: game.new_location("sidewalk")*
+*Example:*
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_location("sidewalk")*
 
 4. Add the description of the location in double quotes (don't forget the comma):  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game.new_location("Name of Location"**,"Description of the location"**)  
-*Example: game.new_location("sidewalk", "You are outside on a sidewalk.  There is a large glass door to the east.")*
+*Example:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_location("sidewalk", "You are outside on a sidewalk.  There is a large glass door to the east.")*
 
 5. Store your new location in a variable:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**location_variable =** game.new_location("Name of Location","Description of the location")  
-*Example: sidewalk = game.new_location("sidewalk", "You are outside on a sidewalk.  There is a large glass door to the east.")*
+*Example:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sidewalk = game.new_location("sidewalk", "You are outside on a sidewalk.  There is a large glass door to the east.")*
 
 ### To create a new location
 1. Type in the game variable:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**game_variable**  
-*Example: game*
+*Example:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game*
 
-1. Add the new_connection command:
+1. Add the new_connection command:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game_variable **. new_connection()**  
-*Example: game.new_connection()*
+*Example:* 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_connection()*
 
 2. Add the name of the connection:  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game_variable.new_connection(**"Name of the Connection"**)  *Example: game.new_connection("Front Door")*
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game_variable.new_connection(**"Name of the Connection"**)  
+*Example:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_connection("Front Door")*
 
 3. Add the location variable where the connection starts (the "from")  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game_variable.new_connection("Name of the Connection"**, from_location_variable**)  
-*Example: game.new_connection("Front Door", sidewalk)*
+*Example:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_connection("Front Door", sidewalk)*
 
 4. Add the location variable where the connection end (the "to")  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game_variable.new_connection("Name of the Connection", from_location_variable**, to_location_variable**)  
-*Example: game.new_connection("Front Door", sidewalk, vestibule)*
+*Example:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_connection("Front Door", sidewalk, vestibule)*
 
 5. Add the direction for going from the start location to the end location (like IN or NORTH):  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game.new_connection("Name of the Connection", name_of_a_location_variable, name_of_a_location_variable**, DIRECTION**)  
-*Example: game.new_connection("Front Door", sidewalk, vestibule, IN)*
+*Example:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_connection("Front Door", sidewalk, vestibule, IN)*
 
 6. Add the reverse direction (the direction for going from the end location to the start location:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game.new_connection("Name of the Connection", name_of_a_location_variable, name_of_a_location_variable, DIRECTION**, REVERSE_DIRECTION)  
-*Example: game.new_connection("Front Door", sidewalk, vestibule, IN, OUT)*
+*Example:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_connection("Front Door", sidewalk, vestibule, IN, OUT)*
 
 One other thing. Those square brackets [] around the directions:  
 Square brackets are used for directions when you want to be able to type two different directions to go to the same place.  So, you could type IN to go into a building.  Or EAST to go into the same building.  To make a connection have two directions go to a single location:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game.new_connection("Name of the Connection", name_of_a_location_variable, name_of_a_location_variable, **[DIRECTION1, DIRECTION2], [REVERSE_DIRECTION1, REVERSE_DIRECTION2]**)  
-*Example: game.new_connection("Front Door", sidewalk, vestibule, [IN, EAST], [OUT, WEST])*
+*Example:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_connection("Front Door", sidewalk, vestibule, [IN, EAST], [OUT, WEST])*
 
 ##### Note that where just IN used to be as the fourth piece of info needed by new_connection(), there is now [IN, EAST] as that fourth piece of information.
                                             
@@ -60,16 +74,20 @@ Square brackets are used for directions when you want to be able to type two dif
 ### To set where the game starts:
 1. Type in the game variable:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**game_variable**  
-*Example: game*
+*Example:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game*
 
 2. Use the new_player command:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game **. new_player()**  
-*Example: game.new_player()*
+*Example:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_player()*
 
 3. Add a location variable:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game.new_player(**location_variable**)  
-*Example: game.new_player(sidewalk)*
+*Example:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_player(sidewalk)*
 
 4. Store the new player in a variable:   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**player_variable =** game.new_player(location_variable)  
-*Example: player = game.new_player(sidewalk)*
+*Example:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*player = game.new_player(sidewalk)*

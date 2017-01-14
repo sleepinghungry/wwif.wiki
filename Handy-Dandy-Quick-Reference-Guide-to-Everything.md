@@ -17,11 +17,11 @@
 *&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;front_door = game.new_connection("Front Door", sidewalk, vestibule, [IN, EAST], [OUT, WEST])*
 
 ### Command to set the location where the game starts:
-######&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**player_variable = game_variable.set_player(location_variable)**
+######&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**player_variable = game_variable.new_player(location_variable)**
 
 *Example:*
 
-*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;player = game.set_player(sidewalk)*
+*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;player = game.new_player(sidewalk)*
 
 ## Items
 ### Command to create a new item:  

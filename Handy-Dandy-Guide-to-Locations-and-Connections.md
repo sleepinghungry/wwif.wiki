@@ -8,12 +8,12 @@
    
 2. Add the new_location command to it:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game_variable **. new_location()**  
-*Example:* 
+*Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_location()*
 
 3. Add the name of the location in double quotes:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game_variable.new_location(**"Name of Location"**)  
-*Example:*
+*Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.new_location("sidewalk")*
 
 4. Add the description of the location in double quotes (don't forget the comma):  

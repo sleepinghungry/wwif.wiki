@@ -16,7 +16,7 @@
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___angry_elf =___ *Actor("angry elf")*
 
-### To set your new characters starting location:
+### To set your new characters starting location
 1. Type in the actor variable:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**actor_variable**  
 *Example:*  
@@ -33,7 +33,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*angry_elf.set_location(*___playground___*)*
 
 
-### To add an in-game command for an actor:
+### To add an in-game command for an actor
 1. Choose what actor variable you want to attach a special command to:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**actor_variable**  
 *Example:*  
@@ -54,7 +54,7 @@
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*angry_elf.add_phrase("chat"*___, Say("The angry elf glares at you as you attempt to start a conversation.")___*)*
 
-### To add the character to the game:
+### To add the character to the game
 1. Use the game variable:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**game_variable**  
 *Example:*  
@@ -69,3 +69,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game_variable.add_actor(**actor_variable**)  
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.add_actor(*___angry_elf___*)*
+
+### To create an Animal (or any character that moves around the game on their own) to the game
+1. 

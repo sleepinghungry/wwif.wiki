@@ -23,7 +23,7 @@ _(Animals can roam around to different locations, actors have to stay in a singl
 *Example for Animals:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___sad_polar_bear =___ *Animal("sad polar bear")*
 
-### To set your new characters starting location
+### To set your new character's starting location
 1. Type in the actor or animal variable:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**actor__or_animal_variable**  
 *Example for Actors:*  

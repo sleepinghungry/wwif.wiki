@@ -4,7 +4,7 @@
       if thing.health == 2:
         game.output("The character doesn't look good.  It says, \"I don't feel very good.\"")
       elif thing.health == 1:
-        game.output("The character closes its eyes and whispers, \"I should've gotten that ice cream cone last Saturday.\"")
+        game.output("The character closes its eyes and whispers, \"I should've been a game designer.\"")
       elif thing.health == 0:
         game.output("The character doesn't respond.")
       elif thing.health < 0:

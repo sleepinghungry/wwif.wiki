@@ -59,6 +59,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*office_door*___.make_requirement()___
 
 3. Add the item that is required for your location or connection  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;location_or_connection_variable. make_requirement(**item_variable**)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;location_or_connection_variable.make_requirement(**item_variable**)  
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*office_door.make_requirement(*___key___*)* 

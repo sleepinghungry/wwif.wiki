@@ -1,6 +1,7 @@
 ## Step-By-Step Guide
 ### To create a new actor or animal:  
 _(Animals can roam around to different locations, actors have to stay in a single location)_  
+
 1. Use the Actor or Animal command:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Actor_or_Animal()**  
 *Example for Actors:*  

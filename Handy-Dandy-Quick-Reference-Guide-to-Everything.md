@@ -46,4 +46,53 @@
 *Example:*
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*key.add_phrase("rub key", Say("This is not a magic lamp."))*
-    
+
+
+## Actors and Animals
+### Command to create an Actor or Animal:
+######&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**actor_variable = Actor("name of actor")**  
+######&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**animal_variable = Animal("name of animal")**  
+
+*Examples:*
+
+*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;angry_elf = Actor("angry elf")*  
+*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sad_polar_bear = Animal("sad polar bear")*
+
+### Command to set your new character's starting location
+######&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**actor_or_animal_variable.set_location(location_variable)**  
+
+*Examples:*
+
+*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;angry_elf.set_location(playground)*
+*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sad_polar_bear.set_location(upstairs)*
+
+### Command to set limits on your new character's roaming (animal only)
+######&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**animal_variable.set_allowed_locations([location_variable1, location_variable2, location_variable3])**  
+
+*Example:*
+
+*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sad_polar_bear.set_allowed_locations([upstairs,vestibule,front])*
+
+### Command to add a new character to the game
+######&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**game_variable.add_actor(actor_or_animal_variable)**  
+
+*Examples:*
+
+*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game.add_actor(angry_elf)*  
+*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game.add_actor(sad_polar_bear)*
+
+### Command to add an in-game command for an actor or animal
+######&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**actor_or_animal_variable.add_phrase("command", Say("What the game says after you use the game command"))**  
+
+*Examples:*
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*angry_elf.add_phrase("chat", Say("The angry elf glares at you."))*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*sad_polar_bear.add_phrase("pet bear", Say("The polar bear smiles."))*  
+
+### Command to add an in-game command with many responses:
+######&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**actor_or_animal_variable.add_phrase("command", Say("What the game says after you use the game command"))**  
+
+*Examples:*
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*angry_elf.add_phrase("chat", Say(["The angry elf glares at you.", "The angry elf snorts in derision.","The angry elf mutters to himself and turns his back on you."]))*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*sad_polar_bear.add_phrase("pet bear", Say(["The polar bear smiles sadly.","The polar bear licks your face sadly.","The polar bear closes its eyes sadly and dreams of playing in the snow."]))*  

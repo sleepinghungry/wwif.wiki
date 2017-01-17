@@ -1,5 +1,5 @@
 ### To have a character die while talking to it:
-    def custom_action(game, thing):
+    def final_words(game, thing):
       thing.health -= 1
       if thing.health == 2:
         game.output("The character doesn't look good.  It says, \"I don't feel very good.\"")
@@ -10,7 +10,7 @@
       elif thing.health < 0:
         game.output("The character has died.")
     
-    actor_or_animal_variable.add_phrase("chat", custom_action)
+    actor_or_animal_variable.add_phrase("chat", final_words)
 
 _This code is easily edited to handle fighting by changing "chat" to "fight" or "kill"_
 

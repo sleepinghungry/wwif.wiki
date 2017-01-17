@@ -29,7 +29,6 @@
 ###### Use the [The Handy Dandy Guide to Items](https://github.com/sleepinghungry/wwif/wiki/Handy-Dandy-Guide-to-Items/) for step-by-step instructions
 
 ## Actors Homework
-
 1. Open IDLE  
 2. Open wwif/homework/actors.py  (You will code your homework in this file)  
 3. **Save As actors.py as your_name3.py**  (I would save as eping3.py.  DO NOT OVERWRITE YOUR LOCATIONS OR ITEMS HOMEWORK)
@@ -44,7 +43,6 @@
    * 1 set_allowed_locations command
    * 1 add_phrase command 
    * 1 add_actor command   
-
 6. Optional.  (Advanced): Add a custom action to the character using
    * 1 def custom_action definition
    * 1 add_phrase command using the Verb command instead of the Say command

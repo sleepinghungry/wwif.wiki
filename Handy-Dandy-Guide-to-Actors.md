@@ -11,74 +11,64 @@ _(Animals can roam around to different locations, actors have to stay in a singl
 
 2. Insert the name of your new character:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Actor_or_Animal(**"name of character"**)  
-*Example for Actors:*  
+*Examples:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Actor(*___"angry elf"___*)*  
-*Example for Animals:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Animal(*___"sad polar bear"___*)*  
 
 3. Store your new character in a variable:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**actor_or_animal_variable =** Actor_or_Animal("name of character")  
-*Example for Actors:*  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___angry_elf =___ *Actor("angry elf")*  
-*Example for Animals:*  
+*Examples:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___angry_elf =___ *Actor("angry elf")*   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___sad_polar_bear =___ *Animal("sad polar bear")*
 
 ### To set your new character's starting location
 1. Type in the actor or animal variable:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**actor__or_animal_variable**  
-*Example for Actors:*  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;***angry_elf***  
-*Example for Animals:*  
+*Examples:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;***angry_elf***   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;***sad_polar_bear***
 
 2. Attach the set_location command to it:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;actor_or_animal_variable**.set_location()**  
-*Example for Actors:*  
+*Examples:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*angry_elf*___.set_location()___  
-*Example for Animals:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*sad_polar_bear*___.set_location()___  
 
 3. Add the location_variable of the starting location:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;actor_or_animal_variable.set_location(**location_variable**)  
-*Example for Actors:*  
+*Examples:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*angry_elf.set_location(*___playground___*)*  
-*Example for Animals:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*sad_polar_bear.set_location(*___upstairs___*)*  
 
 ### To add an in-game command for an actor or animal
 1. Choose what actor variable you want to attach a special command to:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**actor_or_animal_variable**  
-*Example for Actors:*  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;***angry_elf***  
-*Example for Animals:*  
+*Examples:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;***angry_elf***   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;***sad_polar_bear***  
 
 2. Attach the add_phrase command to it:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;actor_or_animal_variable**.add_phrase()**  
-*Example for Actors:*  
+*Examples:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*angry_elf*___.add_phrase()___  
-*Example for Animals:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*sad_polar_bear*___.add_phrase()___
 
 3. Add the in-game command as the first piece of info needed by the add_phrase command:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;actor_or_animal_variable.add_phrase(**"in-game command"**)  
-*Example for Actors:*  
+*Examples:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*angry_elf.add_phrase(*___"chat"___*)*  
-*Example for Animals:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*sad_polar_bear.add_phrase(*___"chat"___*)*  
 
 4. Add the Say command (Yes, we're putting a command INSIDE another command!):
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;actor__or_animal_variable.add_phrase("in-game command"**, Say()**)  
-*Example for Actors:*  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*angry_elf.add_phrase("chat"*___, Say()___*)*  
-*Example for Animals:*  
+*Examples:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*angry_elf.add_phrase("chat"*___, Say()___*)*   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*sad_polar_bear.add_phrase("chat"*___, Say()___*)*
 
 5. Add what the game says when the in-game command is used:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;actor_or_animal_variable.add_phrase("in-game command"**, Say("What the game will say.")**)  
-*Example:*  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*angry_elf.add_phrase("chat"*___, Say("The angry elf glares at you as you attempt to start a conversation.")___*)*  
-*Example:*  
+*Examples:*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*angry_elf.add_phrase("chat"*___, Say("The angry elf glares at you as you attempt to start a conversation.")___*)*   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*sad_polar_bear.add_phrase("chat"*___, Say("The polar bear groans sadly.")___*)*  
 
 ### To add the character to the game
@@ -94,9 +84,8 @@ _(Animals can roam around to different locations, actors have to stay in a singl
 
 3. Add the actor or animal variable:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;game_variable.add_actor(**actor_or_location_variable**)  
-*Example for Actors:*  
+*Examples:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.add_actor(*___angry_elf___*)*  
-*Example for Animals:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.add_actor(*___sad_polar_bear___*)*
 
 ### To set where your animal is allowed to roam (animal only command):

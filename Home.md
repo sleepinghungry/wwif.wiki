@@ -12,5 +12,4 @@ Welcome to the wwif wiki!
 
 [The Handy Dandy Guide to Items](https://github.com/sleepinghungry/wwif/wiki/Handy-Dandy-Guide-to-Items)
 
-The Handy Dandy Guide to Actors (TBD)
-
+[The Handy Dandy Guide to Actors](https://github.com/sleepinghungry/wwif/wiki/Handy-Dandy-Guide-to-Actors)

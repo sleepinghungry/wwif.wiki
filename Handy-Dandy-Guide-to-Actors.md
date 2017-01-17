@@ -1,5 +1,6 @@
 ## Step-By-Step Guide
-### To create a new actor or animal.  (Animals can roam around to different locations, actors have to stay in a single location):
+### To create a new actor or animal:  
+_(Animals can roam around to different locations, actors have to stay in a single location)_  
 1. Use the Actor or Animal command:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Actor_or_Animal()**  
 *Example for Actors:*  
@@ -142,7 +143,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*angry_elf.add_phrase("chat"*___, Say()___*)*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*sad_polar_bear.add_phrase("pet polar bear"*___, Say()___*)*  
 
-5. Add a list of things the game will say when the in-game command is used.  Remember, a list is made by using square brackets [].  Each item in the list is separated by commas [list_item1, list_item2, list_item3]:  
+5. Add a list of things the game will say when the in-game command is used.  This list will go in the Say command.  Remember, a list is made by using square brackets [].  Each item in the list is separated by commas [list_item1, list_item2, list_item3]:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;item_actor_or_animal_variable.add_phrase("in-game command", Say(**["A lot of text.","Some more text.","One other piece of text."]**))  
 *Examples:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*red_ball.add_phrase("bounce ball"*, Say(___["This is fun!","The ball bounces happily."]___)*)*  

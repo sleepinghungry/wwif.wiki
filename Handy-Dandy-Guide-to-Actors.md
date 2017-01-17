@@ -55,7 +55,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*angry_elf.add_phrase("chat"*___, Say("The angry elf glares at you as you attempt to start a conversation.")___*)*
 
 ### To add the character to the game
-1. Use the game variable:
+1. Use the game variable:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**game_variable**  
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;***game***
@@ -70,5 +70,7 @@
 *Example:*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*game.add_actor(*___angry_elf___*)*
 
-### To create an Animal (or any character that moves around the game on their own) to the game
+### To create a new animal (or any character that moves around the game on their own) to the game
 1. 
+
+### TBD: point to the previous sections for the same commands.  Add the set_allowed_locations command.  Add the Say multiple commands.  Add the phrase-custom action command.

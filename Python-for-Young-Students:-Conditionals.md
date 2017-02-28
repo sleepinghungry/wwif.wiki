@@ -15,7 +15,7 @@ Let's turn our plain english sentence into pseudo code:
 > if you finished eating dinner:  
 > &nbsp;&nbsp;&nbsp;&nbsp;you can watch TV
 
-The above pseudo code still reads like a sentence, but it's formatted like code.  You can breakdown the pseudo code into the following sections:
+The above pseudo code still reads like a sentence, but it's formatted like code.  You can breakdown the pseudo code into the following sections:  
 1. the if keyword  
 2. the boolean expression (In this case _you finished eating dinner_)  
 3. the colon _:_  

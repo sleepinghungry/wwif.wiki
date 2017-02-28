@@ -34,3 +34,15 @@ _Example:_
 &nbsp;&nbsp;&nbsp;&nbsp;` if something <= something_else:`  
 _Example:_  
 &nbsp;&nbsp;&nbsp;&nbsp;`if price <= 45000:`
+
+<br>
+#### If you want to check if something is true:
+&nbsp;&nbsp;&nbsp;&nbsp;` if something == True:`  
+_Example:_  
+&nbsp;&nbsp;&nbsp;&nbsp;`if answer == True:`
+
+<br>
+#### If you want to check if something is false:
+&nbsp;&nbsp;&nbsp;&nbsp;` if something == False:`  
+_Example:_  
+&nbsp;&nbsp;&nbsp;&nbsp;`if answer == False:`

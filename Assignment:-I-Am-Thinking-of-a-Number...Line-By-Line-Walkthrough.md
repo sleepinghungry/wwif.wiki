@@ -4,7 +4,27 @@
 Create a variable that will keep track if the game is over or not and set it to a boolean value (either _True_ or _False_).  This will be used in Line 2 to either keep the game going or end the game.
 
 ##### Line 2:
-Use the _while_ keyword, the variable you created above, and a colon to start the while statement.  You may or may  not want to use the _not_ keyword to negate your variable from Line 1.
+Use the _while_ keyword, the variable you created above, and a colon to start the while statement.  You may or may  not want to use the _not_ keyword to negate your variable from Line 1.  Examples:
+
+If you named your Line 1 variable game_over and set it to False:  
+    
+    game_over = False
+
+Your while statement would look like this:  
+     
+    while not game_over:
+
+Because you want the program to keep looping if the game is NOT over.
+
+But, if you named your Line 1 variable still_guessing and set it to True:  
+     
+    still_guessing = True
+
+Your while statement would look like this:  
+     
+    while still_guessing:
+
+Because you want the game to keep going while the user is still guessing.
 
 ##### Line 3:
 Create a variable that will store the guess prompted by the _input()_ command.  In the _input()_ command, include text to ask a user for a number.
@@ -31,5 +51,4 @@ Use the _else_ keyword and a colon to start the else statement
 Use an indent and a _print()_ command to let the user know the guess was correct.
 
 ##### Line 11:
-Use an indent and your variable from Line 1 to end the game.
-
+Use an indent and change your variable from Line 1 (set it to the opposite value you initially set it to) to end the game.

@@ -6,3 +6,6 @@
 
 #### Lectures
 [Explaining Conditionals](https://github.com/sleepinghungry/wwif/wiki/Python-for-Young-Students:-Conditionals)
+
+#### Assignments
+[I Am Thinking of a Number...](https://github.com/sleepinghungry/wwif/wiki/Assignment:-Guess-a-Number)

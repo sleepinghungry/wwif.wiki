@@ -1,7 +1,7 @@
 ###Line By Line Walkthrough 
 
 ##### Line 1:
-Create a variable that will keep track if the game is over or not and set it to a boolean value (either _True_ or _False_).  This will be used in Line 2 to either keep the game going or end the game.
+Create a variable that will keep track of whether the game is over or not, and then set it to a boolean value (either _True_ or _False_).  This will be used in Line 2 to either keep the game going or end the game.
 
 ##### Line 2:
 Use the _while_ keyword, the variable you created above, and a colon to start the while statement.  You may or may  not want to use the _not_ keyword to negate your variable from Line 1.  Examples:

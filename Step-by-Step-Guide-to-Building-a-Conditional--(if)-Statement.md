@@ -81,10 +81,17 @@ Operators include less than (<), greater than (>), equal to (==), not equal to (
 
 #### Step 14: Enter the code that will run if the elif condition is true
 
+#####Correct
     if variable_name < 5:
       print("Too low!")
     elif variable_name > 5:
-      print("Too high!")
+      print("Too high!")  <-- (Correctly indented line of code)
+
+#####Incorrect
+    if variable_name < 5:
+      print("Too low!")
+    elif variable_name > 5:
+    print("Too high!")   <-- (Incorrectly indented line of code)
 
 ### Step-by-Step else statement
 The "else" statement is optional.  If used, the "else" keyword must line up with the associated "if" keyword.
@@ -136,7 +143,7 @@ The "else" statement is optional.  If used, the "else" keyword must line up with
     elif variable_name > 5:
       print("Too high!")
     else:
-      print("You guessed the secret number!")
+      print("You guessed the secret number!")  <-- (Correctly indented line of code)
 
 #####Incorrect
     if variable_name < 5:
@@ -144,7 +151,7 @@ The "else" statement is optional.  If used, the "else" keyword must line up with
     elif variable_name > 5:
       print("Too high!")
     else:
-      print("You guessed the secret number!")
+    print("You guessed the secret number!")  <-- (Incorrectly indented line of code)
 
 ####Can you include more than one line of indented code after an if, elif, or else?
 Yes!  Any code that is indented after an if, elif, or else will only run if the condition is true.  Or in the case of else, only if the other conditions were all false.
